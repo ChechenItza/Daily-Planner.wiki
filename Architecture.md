@@ -56,4 +56,4 @@ See screenshots.
 See screenshots.
 
 # Database architecture
-tbd
+![DB Architecture](http://i.imgur.com/0DJBIsE.jpg)
