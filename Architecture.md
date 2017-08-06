@@ -20,7 +20,9 @@ This application follows the `MVC` architecture design pattern.
 1. `class DayTask`
 1. `struct Break`
 1. `struct Task`
+1. `class TaskContainer`
 1. `struct Group`
+1. `class GroupContainer`
 
 All of those models are declared in two files: `date.h` and `task.h`. `date.h` contains `Date, Year, Month, Day` and `task.h` has the rest.
 
@@ -38,7 +40,11 @@ All of those models are declared in two files: `date.h` and `task.h`. `date.h` c
 
 **Task** represents a task template from which task is made. A task template has a name `QString text`, group `int group_id`, icon `QString icon_path` and id `int id`.
 
+**TaskContainer** holds all instances of `Task`. Also has methods to manage those instances.
+
 **Group** represents a group that task template belongs to. A group has a name `QString name`, color `QString color` and id `int id`.
+
+**GroupContainer** holds all instances of `Group`. Also has methods to manage those instances.
 
 ## Controllers
 ![controllers](http://i.imgur.com/CdmSEnK.jpg)
