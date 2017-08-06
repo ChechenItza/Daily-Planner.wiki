@@ -11,6 +11,8 @@ This application follows the `MVC` architecture design pattern.
 ## Models
 ![models](http://i.imgur.com/KWryf0e.jpg)
 
+![models](http://i.imgur.com/kDt8Aop.png)
+
 1. `class Date` 
 1. `class Year` 
 1. `class Month` 
@@ -58,6 +60,8 @@ All the controllers in `datecontrollers.h` are just classes with static methods 
 **DbController** manages the database. 
 
 ## Views
+![views](http://i.imgur.com/O6EGq9l.png)
+
 1. `class MainWindow`
 1. `class TaskDialog`
 1. More are coming.
@@ -65,6 +69,7 @@ All the controllers in `datecontrollers.h` are just classes with static methods 
 **MainWindow** - See screenshots.
 
 **TaskDialog** - See screenshots.
+
 
 # Database architecture
 ![DB Architecture](http://i.imgur.com/0DJBIsE.jpg)
