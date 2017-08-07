@@ -5,7 +5,7 @@
 - Google android 5 emojis instead of status bar on day buttons
 - Markdown syntax in note edit 
 - Notifications
-- Implement pomodoro technique
+- Pomodoro technique
 - A better way to navigate through months and years
 - Set all the font and colors in `constants.h` and then reference them in views.
 - Rewrite standard widgets to follow application design (QTabBar, QScrollBar, etc.)
