@@ -9,6 +9,7 @@
 - A better way to navigate through months and years
 - Set all the font and colors in `constants.h` and then reference them in views.
 - Rewrite standard widgets to follow application design (QTabBar, QScrollBar, etc.)
+- Release first usable build
 
 ## Ongoing
 - Ability to delete task templates `Task`. All corresponding tasks `DayTask` should be deleted too. One way to implement that is to connect every `DayTask` instance to a signal from `Task`.
