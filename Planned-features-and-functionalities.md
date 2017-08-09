@@ -14,6 +14,7 @@
 ## Ongoing
 - <s>Ability to delete task templates `Task`. All corresponding tasks `DayTask` should be deleted too. One way to implement that is to connect every `DayTask` instance to a signal from `Task`.  </s>  
 - <s>Ability to edit task templates `Task`. Main concern is the style of edit window. </s>
-- Ability to add groups `Group`.
+- <s>Ability to add groups `Group`.</s>
+- Ability to edit and delete groups
 - Edit task time
 - Break window
