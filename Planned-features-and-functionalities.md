@@ -18,3 +18,4 @@
 - Ability to edit and delete groups
 - <s>Edit task time</s>
 - Break window
+- Replace end_time with duration
