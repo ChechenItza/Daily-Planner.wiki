@@ -16,5 +16,5 @@
 - <s>Ability to edit task templates `Task`. Main concern is the style of edit window. </s>
 - <s>Ability to add groups `Group`.</s>
 - Ability to edit and delete groups
-- Edit task time
+- <s>Edit task time</s>
 - Break window
