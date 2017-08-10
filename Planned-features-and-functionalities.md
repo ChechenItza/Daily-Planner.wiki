@@ -18,4 +18,5 @@
 - Ability to edit and delete groups
 - <s>Edit task time</s>
 - Break window
-- Replace end_time with duration
+- <s>Replace end_time with duration</s>
+- Change the type of start_time from `QTime` to `QDateTime`
