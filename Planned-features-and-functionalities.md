@@ -6,7 +6,7 @@
 - Markdown syntax in note edit 
 - Notifications
 - Pomodoro technique
-- A better way to navigate through months and years
+- <s>A better way to navigate through months and years</s>
 - Rewrite standard widgets to follow application design (QTabBar, QScrollBar, etc.)
 - Animations
 - Release first working build
