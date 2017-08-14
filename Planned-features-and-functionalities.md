@@ -20,3 +20,4 @@
 - Break window
 - <s>Replace end_time with duration</s>
 - Change the type of start_time from `QTime` to `QDateTime`
+- If the task is in progress, marking it done should change the `end_time` to `QTime::currentTime()` 
